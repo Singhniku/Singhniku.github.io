@@ -1,6 +1,5 @@
-# This address forwards to my portfolio
+# My portfolio has moved
 
-The portfolio lives in **[Singhniku/Portfolio](https://github.com/Singhniku/Portfolio)** and is live at
-**<https://singhniku.github.io/Portfolio/>**.
-
-This small repository keeps `https://singhniku.github.io` and its older links working.
+It's at **<https://singhniku.github.io/Portfolio/>** now, and the code is in
+[Singhniku/Portfolio](https://github.com/Singhniku/Portfolio). This repository only forwards the old
+address, so the links on my CV and LinkedIn still work.
